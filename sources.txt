@@ -1,0 +1,6 @@
+https://stackoverflow.com/questions/918154/relative-paths-in-python
+https://stackoverflow.com/questions/68439152/how-can-i-install-pil-with-pip
+https://www.google.com/search?client=firefox-b-d&channel=entpr&q=how+t+o+write+a+circle+in+functions%3F
+https://www.geeksforgeeks.org/python/python-pil-imagefont-truetype/
+https://stackoverflow.com/questions/7001144/range-over-characters-in-python
+https://github.com/python-pillow/Pillow/issues/10317
